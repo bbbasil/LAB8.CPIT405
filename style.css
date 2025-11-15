@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background: whitesmoke;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.container {
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+}
+
+h1 {
+  color: darkgreen;
+  margin-bottom: 20px;
+}
+
+.search-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid green;
+  border-radius: 8px;
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: darkgreen;
+}
+
+.results-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 10px silver;
+  text-align: left;
+}
+
+.university {
+  padding: 10px;
+  border-bottom: 1px solid lightgray;
+}
+
+.university:last-child {
+  border-bottom: none;
+}
+
+.university a {
+  color: green;
+  text-decoration: none;
+}
+
+.university a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .search-area {
+    flex-direction: column;
+  }
+  button, input {
+    width: 100%;
+  }
+}
